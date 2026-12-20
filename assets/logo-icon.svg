@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="18" fill="#f4f1f1"/>
+  <g fill="#2f3a35">
+    <!-- woman -->
+    <circle cx="27" cy="30" r="5.5"/>
+    <path d="M24 37c4-1 8 0 10 3l9-2 1 3-11 5-3 6 10 28H11l9-28-3-9c-1-3 2-5 7-6z"/>
+    <!-- man -->
+    <circle cx="68" cy="30" r="5.5"/>
+    <path d="M63 12l3 1-1 14c4 1 8 4 8 9l-1 18 6 28h-8l-6-26-4 26h-8l5-30-1-14c0-5 4-8 8-9l-1-17z"/>
+  </g>
+</svg>
